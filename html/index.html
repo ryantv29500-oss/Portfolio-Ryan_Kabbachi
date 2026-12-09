@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Kabbachi Ryan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Kabbachi Ryan</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="icon" type="image/svg" href="../images/logo.svg">
+</head>
+
+<body>
+    <div class="scroll-progress"></div>
+    <!-- ================= MENU ================= -->
+    <header>
+        <nav>
+            <a href="#a-propos"><img src="../images/logo.svg" alt="Logo Ryan" class="logo"></a>
+            <button class="menu-burger" aria-label="Ouvrir le menu">&#9776;</button>
+            <ul>
+                <li><a href="#a-propos">À propos de moi</a></li>
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#divers">Divers</a></li>
+                <li><a href="#cv">C.V</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ================= À PROPOS ================= -->
+        <section id="a-propos">
+            <h2>À propos de moi</h2>
+            <div class="a-propos-contenu">
+                <div class="a-propos-texte">
+                    <h3>Je suis <span class="bleu">Ryan Kabbachi</span></h3>
+                    <h4>Étudiant en 1re année de BUT Réseaux et Télécommunications</h4>
+                    <p>J'ai 20 ans, je viens de Sermoyer dans l'Ain (01).</p>
+                    <p>Au sein de ma formation à l'IUT d'Aubière, j'apprends les concepts fondamentaux des réseaux, de
+                        la sécurité et des télécommunications à travers des cours, des travaux dirigés (TD), des travaux
+                        pratiques (TP) et des projets tutorés. Cette formation me permet d'acquérir des bases solides,
+                        que je peux ensuite réutiliser et approfondir dans le monde professionnel.</p>
+                </div>
+                <img src="../images/Photo ryan.jpg" alt="Photo de Ryan Kabbachi" class="photo">
+            </div>
+        </section>
+
+        <!-- ================= FORMATION ================= -->
+        <section id="formation">
+            <h2>Mes formations</h2>
+
+            <div class="carte ligne cliquable" onclick="ouvrir('popup-iut')">
+                <img src="../images/logo-uca.png" alt="Logo IUT Clermont Auvergne">
+                <p>IUT Clermont Auvergne</p>
+                <span class="fleche">&rarr;</span>
+            </div>
+
+            <div class="carte ligne cliquable" onclick="ouvrir('popup-pass')">
+                <img src="../images/cropped-Logo-256.png" alt="Logo Université Claude Bernard Lyon 1">
+                <p> Parcours D'accès spécifique santé </p>
+                <span class="fleche">&rarr;</span>
+            </div>
+
+            <div class="carte ligne cliquable" onclick="ouvrir('popup-lycee')">
+                <img src="../images/Lycee-Gabriel-Voisin-Tournus.webp" alt="Logo du lycée Gabriel-Voisin">
+                <p>Lycée Gabriel-Voisin</p>
+                <span class="fleche">&rarr;</span>
+            </div>
+
+            <dialog id="popup-iut">
+                <button class="fermer" onclick="fermer('popup-iut')">&times;</button>
+                <img class="popup-logo" src="../images/logo-uca.png" alt="Logo IUT Clermont Auvergne">
+                <div class="infos">
+                    <p><strong>Nom de l'établissement :</strong> IUT Clermont Auvergne</p>
+                    <p><strong>Année :</strong> 2026 - Présent</p>
+                    <p><strong>Obtention du diplôme :</strong> En cours</p>
+                    <p><strong>Formation :</strong> BUT Réseaux et Télécommunications</p>
+                    <p><strong>Statut de l'étudiant :</strong> 1re année</p>
+                </div>
+
+                <h3>Objectif de la formation</h3>
+                <p>Le BUT Réseaux et Télécommunications est une formation en 3 ans, accessible après le baccalauréat.
+                    Elle forme des techniciens compétents dans les réseaux informatiques, les télécommunications et la
+                    cybersécurité.</p>
+
+                <h3>Pourquoi l'IUT d'Aubière ?</h3>
+                <p>J'ai choisi le BUT Réseaux et Télécommunications parce que l'actualité de la cybersécurité m'a
+                    convaincu de m'orienter vers ce domaine. Attaques par rançongiciel contre des hôpitaux, fuites de
+                    données personnelles, failles dans des logiciels très utilisés : ces événements montrent que la
+                    sécurité des réseaux est devenue un enjeu majeur, et que les entreprises ont besoin de personnes
+                    formées pour y faire face.</p>
+                <p>Ce BUT m'a attiré parce qu'il part des bases : on apprend d'abord comment fonctionnent les réseaux,
+                    les systèmes et les télécommunications, avant d'apprendre à les sécuriser. La formation mélange
+                    cours, travaux pratiques et projets concrets (SAÉ), ce qui correspond à ma façon d'apprendre :
+                    je comprends mieux en pratiquant.</p>
+
+                <h3>Et maintenant ?</h3>
+                <p>Je suis actuellement en première année et je recherche une alternance pour ma deuxième année, à
+                    partir de septembre 2027. Je souhaite rejoindre une entreprise où je pourrai mettre en pratique
+                    ce que j'apprends en cours, notamment en administration réseau et en cybersécurité, tout en
+                    continuant à progresser au contact de professionnels.</p>
+                <div class="telechargements">
+                    <a class="bouton-telecharger" href="../docs/releve-iut-s1.pdf" download>
+                        <span class="icone-telecharger">&#8615;</span>
+                        <strong>Téléchargement du relevé de notes n°1</strong>
+                        <small>Télécharger</small>
+                    </a>
+                </div>
+            </dialog>
+
+            <dialog id="popup-pass">
+                <button class="fermer" onclick="fermer('popup-pass')">&times;</button>
+                <img class="popup-logo" src="../images/cropped-Logo-256.png"
+                    alt="Logo Université Claude Bernard Lyon 1">
+                <div class="infos">
+                    <p><strong>Nom de l'établissement :</strong> Université Claude Bernard Lyon 1</p>
+                    <p><strong>Année :</strong> 2025 - 2026</p>
+                    <p><strong>Formation :</strong> Parcours d'Accès Spécifique Santé (PASS)</p>
+                    <p><strong>Statut :</strong> Réorientation à l'issue de l'année</p>
+                </div>
+
+                <h3>Objectif de la formation</h3>
+                <p>Le PASS est la première année des études de santé. Elle permet d'accéder aux filières de médecine,
+                    pharmacie, odontologie, maïeutique ou kinésithérapie. Pour moi, elle devait être la première étape
+                    pour devenir médecin.</p>
+
+                <h3>Pourquoi la fac de médecine ?</h3>
+                <p>J'ai toujours eu à cœur de comprendre le fonctionnement du corps humain, avec un objectif précis :
+                    pouvoir soigner, et aider les personnes les plus vulnérables.</p>
+
+                <h3>Et maintenant ?</h3>
+                <p>Face à une concurrence très forte et à la difficulté de la formation, j'ai décidé de me réorienter
+                    vers le BUT Réseaux et Télécommunications. Cette année n'a pas été perdue pour autant : elle m'a
+                    appris la résilience, la discipline et la capacité à travailler sous pression, avec un rythme et une
+                    quantité de travail très élevés. J'ai aussi découvert l'importance de l'esprit d'équipe, en
+                    m'entraidant avec d'autres étudiants pour tenir sur la durée. Ces qualités me servent aujourd'hui
+                    dans ma nouvelle formation.</p>
+            </dialog>
+
+            <dialog id="popup-lycee">
+                <button class="fermer" onclick="fermer('popup-lycee')">&times;</button>
+                <img class="popup-logo" src="../images/Lycee-Gabriel-Voisin-Tournus.webp"
+                    alt="Logo du lycée Gabriel-Voisin">
+                <div class="infos">
+                    <p><strong>Nom de l'établissement :</strong> Lycée Gabriel-Voisin</p>
+                    <p><strong>Année :</strong> 2022 - 2025</p>
+                    <p><strong>Obtention du diplôme :</strong> Oui - Mention Bien</p>
+                    <p><strong>Formation :</strong> Baccalauréat général</p>
+                    <p><strong>Spécialités :</strong> Physique-chimie, SVT, option maths complémentaires</p>
+                </div>
+
+                <h3>Objectif de la formation</h3>
+                <p>Le baccalauréat général permet de choisir des spécialités en première et en terminale. J'ai choisi la
+                    physique-chimie et les SVT, avec l'option maths complémentaires.</p>
+
+                <h3>Pourquoi ces spécialités ?</h3>
+                <p>J'ai toujours été attiré par les matières scientifiques. Elles apportent une vraie culture générale
+                    et permettent de comprendre les phénomènes physiques qui ont mené l'humanité jusqu'ici. À
+                    l'époque, ces spécialités répondaient aussi à mon premier projet professionnel : entrer en faculté
+                    de médecine.</p>
+
+                <h3>Et maintenant ?</h3>
+                <p>J'ai obtenu mon baccalauréat avec la mention Bien. Ce parcours m'a donné de solides bases en
+                    mathématiques et en physique, qui m'aident aujourd'hui à mieux aborder les cours du BUT Réseaux et
+                    Télécommunications, notamment en traitement du signal et en électronique.</p>
+
+                <div class="telechargements">
+                    <a class="bouton-telecharger" href="../Releve_de_Notes_234904520500002.pdf" download>
+                        <span class="icone-telecharger">&#8615;</span>
+                        <strong>Téléchargement du relevé de notes du bac</strong>
+                        <small>Télécharger</small>
+                    </a>
+                </div>
+            </dialog>
+        </section>
+
+        <!-- ================= EXPÉRIENCES ================= -->
+        <section id="experiences">
+            <h2>Mes expériences</h2>
+
+            <div class="carrousel">
+                <button class="fleche-carrousel cache" onclick="defiler(-1)">&#8249;</button>
+
+                <div class="carrousel-piste" id="piste">
+                    <div class="carte experience">
+                        <img src="../images/Bressor.webp" alt="Logo Bressor">
+                        <h3>Bressor</h3>
+                        <p>Opérateur de production en intérim : travail en équipe sur une ligne de production, dans le
+                            respect des cadences et des consignes de sécurité.</p>
+                        <button class="lire-plus" onclick="ouvrir('popup-exp1')">Lire plus &rarr;</button>
+                    </div>
+                    <div class="carte experience cache">
+                        <img src="../images/experience2.png" alt="Logo expérience 2">
+                        <h3>Expérience 2</h3>
+                        <p>À REMPLIR : une phrase qui résume ce que tu as fait.</p>
+                        <button class="lire-plus" onclick="ouvrir('popup-exp2')">Lire plus &rarr;</button>
+                    </div>
+                    <div class="carte experience cache">
+                        <img src="../images/experience3.png" alt="Logo expérience 3">
+                        <h3>Expérience 3</h3>
+                        <p>À REMPLIR : une phrase qui résume ce que tu as fait.</p>
+                        <button class="lire-plus" onclick="ouvrir('popup-exp3')">Lire plus &rarr;</button>
+                    </div>
+                </div>
+
+                <button class="fleche-carrousel cache" onclick="defiler(1)">&#8250;</button>
+            </div>
+
+            <dialog id="popup-exp1">
+                <button class="fermer" onclick="fermer('popup-exp1')">&times;</button>
+                <img class="popup-logo" src="../images/Bressor.webp" alt="Logo Bressor">
+                <div class="infos">
+                    <p><strong>Nom de l'entreprise :</strong> Bressor, Grièges (01)</p>
+                    <p><strong>Poste :</strong> Opérateur de production</p>
+                    <p><strong>Statut :</strong> Intérim via Randstad</p>
+                    <p><strong>Période :</strong> du 30 avril au 4 septembre 2026</p>
+                </div>
+                <h3>Situation initiale</h3>
+                <p>J'ai trouvé ce poste en postulant sur HelloWork. Je l'ai pris pour financer mes études, et c'était
+                    aussi l'occasion de découvrir le monde de l'entreprise et le travail en équipe.</p>
+                <h3>Tâches</h3>
+                <p>J'ai travaillé en équipe sur une ligne de production. Mon rôle demandait de suivre les cadences
+                    imposées et de respecter strictement les consignes de sécurité.</p>
+                <h3>Valeur ajoutée</h3>
+                <p>Cette expérience m'a appris la rigueur, l'endurance physique et l'adaptabilité. Elle m'a aussi
+                    montré l'importance du travail en équipe : sur une ligne de production, chaque poste dépend des
+                    autres.</p>
+            </dialog>
+
+            <dialog id="popup-exp2">
+                <button class="fermer" onclick="fermer('popup-exp2')">&times;</button>
+                <img class="popup-logo" src="../images/experience2.png" alt="Logo expérience 2">
+                <div class="infos">
+                    <p><strong>Nom de l'entreprise :</strong> À REMPLIR</p>
+                    <p><strong>Statut :</strong> À REMPLIR</p>
+                </div>
+                <h3>Situation initiale</h3>
+                <p>À REMPLIR</p>
+                <h3>But</h3>
+                <p>À REMPLIR</p>
+                <h3>Tâches</h3>
+                <p>À REMPLIR</p>
+                <h3>Valeur ajoutée</h3>
+                <p>À REMPLIR</p>
+            </dialog>
+
+            <dialog id="popup-exp3">
+                <button class="fermer" onclick="fermer('popup-exp3')">&times;</button>
+                <img class="popup-logo" src="../images/experience3.png" alt="Logo expérience 3">
+                <div class="infos">
+                    <p><strong>Nom de l'entreprise :</strong> À REMPLIR</p>
+                    <p><strong>Statut :</strong> À REMPLIR</p>
+                </div>
+                <h3>Situation initiale</h3>
+                <p>À REMPLIR</p>
+                <h3>But</h3>
+                <p>À REMPLIR</p>
+                <h3>Tâches</h3>
+                <p>À REMPLIR</p>
+                <h3>Valeur ajoutée</h3>
+                <p>À REMPLIR</p>
+            </dialog>
+        </section>
+
+        <!-- ================= COMPÉTENCES ================= -->
+        <section id="competences">
+            <h2>Mes compétences</h2>
+
+            <div class="onglets">
+                <button class="onglet actif" onclick="afficherOnglet('humaines', this)">Humaines</button>
+                <button class="onglet" onclick="afficherOnglet('techniques', this)">Techniques</button>
+            </div>
+
+            <!-- Onglet Humaines -->
+            <div id="humaines" class="grille grille-3">
+                <div class="carte competence">
+                    <span class="icone">📅</span>
+                    <h3>Organisation</h3>
+                    <p>Je structure mes priorités et mes tâches avec méthode pour respecter chaque échéance sans me
+                        laisser déborder.</p>
+                </div>
+                <div class="carte competence">
+                    <span class="icone">🤝</span>
+                    <h3>Esprit d'équipe</h3>
+                    <p>Je travaille avec les autres de manière solidaire en contribuant au travail de l’équipe.</p>
+                </div>
+                <div class="carte competence">
+                    <span class="icone">🎯</span>
+                    <h3>Persévérance</h3>
+                    <p>Face à un problème complexe ou un blocage technique, je garde le cap jusqu'à trouver une solution
+                        fiable.</p>
+                </div>
+                <div class="carte competence">
+                    <span class="icone">⚡</span>
+                    <h3>Efficacité</h3>
+                    <p>Je vais droit au but en alliant rapidité d'exécution et qualité du résultat.</p>
+                </div>
+                <div class="carte competence">
+                    <span class="icone">💡</span>
+                    <h3>Curiosité</h3>
+                    <p>J'aime comprendre comment les systèmes fonctionnent en profondeur et j'explore constamment de
+                        nouvelles notions par moi-même.</p>
+                </div>
+                <div class="carte competence">
+                    <span class="icone">📐</span>
+                    <h3>Rigueur</h3>
+                    <p>Je veille au détail, à la fiabilité et à la précision dans chacun de mes livrables et
+                        configurations.</p>
+                </div>
+            </div>
+
+            <!-- Onglet Techniques -->
+            <div id="techniques" class="techniques cache">
+                <div class="techniques-menu">
+                    <button class="categorie actif" onclick="afficherCategorie('cat-reseaux', this)">Réseaux</button>
+                    <button class="categorie" onclick="afficherCategorie('cat-programmation', this)">Programmation</button>
+                    <button class="categorie" onclick="afficherCategorie('cat-telecoms', this)">Télécommunications</button>
+                    <button class="categorie" onclick="afficherCategorie('cat-systemes', this)">Systèmes</button>
+                    <button class="categorie" onclick="afficherCategorie('cat-securite', this)">Sécurité</button>
+                    <button class="categorie" onclick="afficherCategorie('cat-langues', this)">Langues</button>
+                </div>
+
+                <div class="techniques-contenu">
+                    <!-- RÉSEAUX -->
+                    <div id="cat-reseaux" class="categorie-bloc">
+                        <h3>Réseaux</h3>
+                        <details>
+                            <summary>Installation et configuration d'équipements réseaux</summary>
+                            <p>Au cours de ma formation, notamment lors des travaux dirigés, des travaux pratiques et
+                                des projets universitaires, j'ai manipulé différents équipements réseaux : principalement du
+                                matériel Cisco (switchs et routeurs) ainsi que des points d'accès D-Link. J'ai
+                                également réalisé des simulations d'architectures sous Cisco Packet Tracer (VLAN,
+                                routage statique).</p>
+                        </details>
+                        <details>
+                            <summary>Adressage IP et modèles de référence</summary>
+                            <p>Étude des modèles OSI et TCP/IP, mise en place de plans d'adressage IPv4 et IPv6 et
+                                découpage en sous-réseaux.</p>
+                        </details>
+                        <details>
+                            <summary>Services et protocoles réseau (DNS, DHCP, SSH, FTP, Telnet)</summary>
+                            <p>Configuration des services DNS (résolution de noms de domaine) et DHCP (attribution
+                                automatique d'adresses IP) aussi bien sur Windows Server que sur Linux. Utilisation de
+                                SSH pour établir des connexions sécurisées entre machines, manipulation des protocoles
+                                FTP et Telnet, et analyse de trames avec Wireshark.</p>
+                        </details>
+                    </div>
+
+                    <!-- PROGRAMMATION -->
+                    <div id="cat-programmation" class="categorie-bloc cache">
+                        <h3>Programmation</h3>
+                        <details>
+                            <summary>HTML / CSS</summary>
+                            <p>Acquisition des bases du développement web au cours de ma formation : structure de pages
+                                HTML et mise en page avec Flexbox et Grid.</p>
+                        </details>
+                        <details>
+                            <summary>Bash</summary>
+                            <p>Une fois les bases du terminal Linux acquises, j'ai appris à écrire des scripts Bash
+                                intégrant des boucles, des conditions et des fonctions afin d'automatiser certaines
+                                tâches système (menus interactifs, calculs de cumuls, gestion de répertoires).</p>
+                        </details>
+                        <details>
+                            <summary>Python</summary>
+                            <p>Écriture de scripts en travaux pratiques pour afficher le niveau Wi-Fi selon
+                                l'intensité du signal ou suivre le niveau et la consommation d'une batterie.</p>
+                        </details>
+                    </div>
+
+                    <!-- TÉLÉCOMMUNICATIONS -->
+                    <div id="cat-telecoms" class="categorie-bloc cache">
+                        <h3>Télécommunications</h3>
+                        <details>
+                            <summary>Générateur Basse Fréquence (GBF)</summary>
+                            <p>Au cours de ma formation, notamment lors des travaux dirigés et des travaux pratiques,
+                                j'ai appris à utiliser des générateurs de basses fréquences (GBF) de marque RIGOL afin
+                                de générer différents types de signaux (carrés, sinusoïdaux, constants) avec des
+                                fréquences, amplitudes et charges spécifiques, appliqués à différents systèmes et câbles
+                                pour étudier les transmissions analogiques et numériques.</p>
+                        </details>
+                        <details>
+                            <summary>Oscilloscope</summary>
+                            <p>Utilisation d'oscilloscopes de marque Keysight, à 2 ou 4 voies, lors des travaux dirigés
+                                et pratiques pour visualiser un ou plusieurs signaux simultanément et mesurer leurs
+                                paramètres (amplitude, période, fréquence, phase).</p>
+                        </details>
+                        <details>
+                            <summary>Fibre optique</summary>
+                            <p>Découverte en travaux dirigés et pratiques de la fibre optique monomode et multimode,
+                                de ses différents connecteurs, des techniques de soudure et des équipements associés
+                                (réflectomètre OTDR de marque ANRITSU, bobines d'amorce et de fin), avec réalisation
+                                d'études techniques pour analyser les pertes optiques, la puissance transmise et les
+                                paramètres influençant la qualité de la transmission.</p>
+                        </details>
+                        <details>
+                            <summary>TNT, satellite et communication sans fil</summary>
+                            <p>Découverte du fonctionnement de la Télévision Numérique Terrestre (TNT) à travers
+                                l'utilisation d'équipements TRIAX et ALCAD, de répartiteurs satellites Astra et Hot
+                                Bird et d'un analyseur de champ SEFRAM. Étude également des principes de la
+                                communication sans fil via l'utilisation d'antennes pour observer les pertes de signal
+                                liées à l'environnement et aux obstacles.</p>
+                        </details>
+                    </div>
+
+                    <!-- SYSTÈMES -->
+                    <div id="cat-systemes" class="categorie-bloc cache">
+                        <h3>Systèmes</h3>
+                        <details>
+                            <summary>Administration Linux en ligne de commande</summary>
+                            <p>Au cours de mes travaux dirigés et travaux pratiques, j'ai pris en main l'environnement
+                                Linux en ligne de commande pour naviguer dans l'arborescence, lister, créer, modifier
+                                ou supprimer des fichiers, et gérer les droits et permissions des utilisateurs sur le
+                                système.</p>
+                        </details>
+                        <details>
+                            <summary>Virtualisation de systèmes</summary>
+                            <p>Création et déploiement de machines virtuelles via des hyperviseurs tels que VirtualBox
+                                et VMware, avec configuration des cartes réseau virtuelles, des ressources matérielles
+                                allouées et des instantanés (snapshots).</p>
+                        </details>
+                    </div>
+
+                    <!-- SÉCURITÉ -->
+                    <div id="cat-securite" class="categorie-bloc cache">
+                        <h3>Sécurité</h3>
+                        <details>
+                            <summary>Hygiène informatique et veille (ANSSI / CERT-FR)</summary>
+                            <p>Titulaire du badge CybeR&T en hygiène informatique (2026), j'applique les bonnes
+                                pratiques recommandées par l'ANSSI pour la protection des postes et des accès, tout en
+                                assurant une veille sur les avis publiés par le CERT-FR.</p>
+                        </details>
+                        <details>
+                            <summary>Gestion des vulnérabilités et sécurisation des protocoles</summary>
+                            <p>Dans le cadre d'un projet universitaire et des travaux pratiques, j'ai étudié l'analyse des
+                                failles de sécurité via les référentiels CVE et CVSS, ainsi que la mise en évidence des
+                                risques liés aux protocoles non chiffrés (Telnet) au profit de solutions sécurisées
+                                comme SSH.</p>
+                        </details>
+                    </div>
+
+                    <!-- LANGUES -->
+                    <div id="cat-langues" class="categorie-bloc cache">
+                        <h3>Langues</h3>
+                        <details>
+                            <summary>Anglais</summary>
+                            <p>Niveau B1+ dans un contexte courant : compréhension de contenus écrits et oraux du
+                                quotidien et capacité à échanger sur des sujets généraux.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROJETS ================= -->
+        <section id="projets">
+            <h2>Mes projets</h2>
+
+            <div class="projets">
+                <div class="projets-liste">
+                    <div class="carte projet">
+                        <div class="projet-texte">
+                            <h3>Dispositif de transmission</h3>
+                            <p>Étude d'un signal entre un émetteur et un récepteur, et de l'effet du bruit.</p>
+                            <a class="lien-projet" href="projet1.html">Voir le projet &rarr;</a>
+                        </div>
+                        <img src="../images/projet1.jpg" alt="Aperçu du projet Dispositif de transmission">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIVERS ================= -->
+        <section id="divers">
+            <h2>Divers</h2>
+
+            <div class="grille grille-2">
+                <div class="carte divers">
+                    <h3>Sport</h3>
+                    <p><strong>Musculation :</strong> la salle est devenue un vrai rendez-vous avec moi-même. Chaque
+                        séance me fait progresser, physiquement comme mentalement : je gagne en force, en confiance, et
+                        je cherche toujours à battre mes propres limites. Aujourd'hui , j'ai acquis le Niveau équivalent
+                        au maximum
+                        requis aux évaluations
+                        militaires (CSO / CCPM) sur les
+                        exercices suivants : 85
+                        pompes/min (max requis 50),
+                        20 tractions strictes(maximum à 17), test
+                        navette Luc Léger (VMA 16
+                        km/h), chaise isométrique (2
+                        min 50)</p>
+                    <button class="bouton-petit" onclick="ouvrir('popup-muscu')">Voir photo et vidéo</button>
+
+                    <p><strong>Escalade :</strong> ce que j'aime, c'est le mélange entre la tension et la récompense.
+                        À chaque dégaine à clipper, le stress monte, et arriver en haut de la voie procure une
+                        satisfaction difficile à décrire.</p>
+                    <p><strong>Football :</strong> ici, c'est 100 % passion. Comme beaucoup, j'ai grandi en rêvant de
+                        fouler la pelouse d'un grand stade et de vivre ce que vivent les joueurs sur le terrain. Ce rêve
+                        d'enfant ne m'a jamais quitté.</p>
+                </div>
+
+                <div class="carte divers">
+                    <h3>Informatique</h3>
+                    <p>Tout a commencé par de la curiosité : je voulais comprendre comment fonctionne un ordinateur,
+                        ce qui se passe à l'intérieur quand on l'allume. Petit à petit, j'ai creusé de plus en plus
+                        loin, et cette curiosité est devenue une vraie passion.</p>
+                    <p>En suivant l'actualité de la cybersécurité (attaques, fuites de données, failles découvertes),
+                        j'ai compris à quel point protéger les systèmes est devenu essentiel. C'est ce qui m'a donné
+                        envie d'entrer en BUT Réseaux et Télécommunications.</p>
+                    <p><strong>Immersion professionnelle :</strong> J'ai également effectué une journée d'immersion au
+                        sein de <strong>Neyrial Informatique</strong>, ce qui m'a permis de découvrir le quotidien d'une
+                        entreprise du secteur numérique, son organisation technique et la réalité des métiers liés aux
+                        infrastructures et au support informatique.</p>
+                </div>
+            </div>
+
+            <dialog id="popup-muscu">
+                <button class="fermer" onclick="fermer('popup-muscu')">&times;</button>
+                <img class="photo-grande" src="../images/muscu.jpg" alt="Photo musculation">
+                <video class="video-muscu" controls src="../videos/muscu.mp4"></video>
+            </dialog>
+        </section>
+
+        <!-- ================= C.V ================= -->
+        <section id="cv">
+            <h2>C.V</h2>
+            <div class="carte ligne">
+                <p>Retrouvez mon CV complet en PDF :</p>
+                <a class="bouton-petit pousse-droite" href="../CV_Ryan_Kabbachi.pdf" target="_blank">Voir mon CV</a>
+                <a class="bouton-petit" href="../CV_Ryan_Kabbachi.pdf" download>Télécharger</a>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact">
+            <h2>Me contacter</h2>
+
+            <div class="carte ligne">
+                <p class="normal">Envoyez-moi un e-mail ou passez par mes réseaux pour tout renseignement
+                    complémentaire :</p>
+            </div>
+
+            <div class="contact-ligne">
+                <span><strong>✉ E-mail</strong></span>
+                <a href="mailto:Ryan.KABBACHI@etu.uca.fr">Ryan.KABBACHI@etu.uca.fr</a>
+            </div>
+
+            <div class="contact-ligne">
+                <span><strong>🌐 Réseaux sociaux</strong></span>
+                <span id="reseaux">
+                    <a href="https://www.linkedin.com/in/monid" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/ryantv29500-oss" target="_blank">GitHub</a>
+                </span>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= PIED DE PAGE ================= -->
+    <footer>
+        <img src="../images/logo.svg" alt="Logo Ryan" class="logo">
+        <p><strong>Portfolio créé par Ryan Kabbachi</strong></p>
+        <p>&copy; 2026 KABBACHI Ryan</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
