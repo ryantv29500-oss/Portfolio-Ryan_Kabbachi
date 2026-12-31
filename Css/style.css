@@ -1025,6 +1025,46 @@ footer p {
   }
 }
 
+/* ===== Courbes de la page projet-hertzien.html ===== */
+.courbe {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 20px 0;
+  background-color: white;
+  border-radius: 12px;
+}
+
+/* Menu plus fin sur telephone */
+@media (max-width: 800px) {
+  html {
+    scroll-padding-top: 65px;
+  }
+
+  header {
+    padding: 6px 10px;
+  }
+
+  nav {
+    padding: 5px 14px;
+    border-radius: 14px;
+  }
+
+  nav .logo {
+    height: 32px;
+  }
+
+  .menu-burger {
+    font-size: 18px;
+    padding: 4px 10px;
+  }
+
+  .projet,
+  .projet-entete {
+    padding: 20px;
+  }
+}
 /* ===== Toujours en dernier ===== */
 .carte.projet.cache,
 .cache {

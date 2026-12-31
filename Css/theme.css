@@ -1,0 +1,370 @@
+/* Theme clair : charge apres style.css, il change les couleurs
+   et ajoute l'accroche, la frise et les etiquettes. */
+:root {
+  --fond: #f5f6f8;
+  --bloc: #ffffff;
+  --bloc-clair: #eef1f5;
+  --bord: #d8dde4;
+  --texte: #1b2330;
+  --texte-doux: #55606e;
+  --bleu: #1d5fd1;
+}
+
+body {
+  background: var(--fond);
+  color: var(--texte);
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bleu { color: var(--bleu); }
+.scroll-progress { background: var(--bleu); }
+
+/* ===== Menu ===== */
+nav,
+nav.scrolled {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--bord);
+  box-shadow: 0 4px 14px rgba(27, 35, 48, 0.08);
+}
+
+nav {
+  max-width: 1160px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+nav a { color: var(--texte); }
+nav ul a:hover,
+nav ul a.active-link { color: var(--bleu); }
+nav ul a::after { background-color: var(--bleu); }
+
+.menu-burger {
+  background: var(--bloc-clair);
+  border-color: var(--bord);
+  color: var(--texte);
+}
+
+/* ===== Titres ===== */
+section h2,
+#a-propos h2,
+.projet-entete h2 {
+  color: var(--texte);
+  text-transform: none;
+}
+
+section h2::after { background: var(--bleu); }
+
+/* ===== Accroche ===== */
+.accroche {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 340px;
+  padding: 40px;
+  background-color: var(--bloc);
+  border: 1px solid var(--bord);
+  border-radius: 20px;
+}
+
+.accroche h1 {
+  margin: 0 0 12px;
+  font-size: 46px;
+  line-height: 1.1;
+}
+
+.accroche-statut {
+  margin: 0 0 16px;
+  font-size: 18px;
+  color: var(--texte-doux);
+}
+
+.accroche-alternance {
+  margin: 0 0 26px;
+  font-weight: bold;
+  color: var(--bleu);
+}
+
+.accroche-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.bouton-plein,
+.bouton-vide {
+  padding: 11px 22px;
+  border: 1px solid var(--bleu);
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.bouton-plein { background-color: var(--bleu); color: white; }
+.bouton-vide { background-color: var(--bloc); color: var(--bleu); }
+.bouton-plein:hover { background-color: #174da9; }
+.bouton-vide:hover { background-color: var(--bloc-clair); }
+
+.photo,
+.photo:hover {
+  border: 4px solid var(--bord);
+  box-shadow: none;
+}
+
+/* ===== A propos ===== */
+#a-propos {
+  background: none;
+  box-shadow: none;
+  color: var(--texte);
+}
+
+#a-propos p {
+  max-width: 75ch;
+  line-height: 1.7;
+}
+
+/* ===== Cartes ===== */
+.carte,
+.carte.projet {
+  background-color: var(--bloc);
+  border-color: var(--bord);
+  backdrop-filter: none;
+}
+
+.carte::before { display: none; }
+
+.carte:hover {
+  background-color: var(--bloc-clair);
+  border-color: var(--bleu);
+  box-shadow: none;
+}
+
+.competence p,
+.projet-texte p { color: var(--texte-doux); }
+.lien-projet,
+.lire-plus,
+.contact-ligne a { color: var(--bleu); }
+.lire-plus { border-color: var(--bord); }
+
+/* Sinon le haut de la carte est coupe par le carrousel */
+.experience:hover { transform: none; }
+
+/* ===== Frise des formations ===== */
+.frise {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-top: 22px;
+  border-top: 2px solid var(--bord);
+}
+
+.etape {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 20px;
+  background-color: var(--bloc);
+  border: 1px solid var(--bord);
+  border-radius: 15px;
+  color: var(--texte-doux);
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Le point sur la ligne */
+.etape::before {
+  content: "";
+  position: absolute;
+  top: -31px;
+  left: 20px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--texte-doux);
+  border-radius: 50%;
+  background-color: var(--fond);
+}
+
+.etape-actuelle::before {
+  border-color: var(--bleu);
+  background-color: var(--bleu);
+}
+
+.etape:hover {
+  background-color: var(--bloc-clair);
+  border-color: var(--bleu);
+}
+
+.etape strong { font-size: 16px; color: var(--texte); }
+.etape-date { font-weight: bold; }
+.etape-actuelle .etape-date { color: var(--bleu); }
+
+.etape img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  padding: 4px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* ===== Competences ===== */
+.etiquettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.etiquettes li {
+  padding: 5px 12px;
+  background-color: var(--bloc);
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+}
+
+.onglets { background-color: var(--bloc); border: 1px solid var(--bord); box-shadow: none; }
+.onglet { color: var(--texte); }
+.onglet.actif,
+.categorie.actif {
+  background-color: var(--bleu);
+  border-color: var(--bleu);
+  color: white;
+  box-shadow: none;
+}
+
+.techniques { background-color: var(--bloc); border-color: var(--bord); }
+.techniques-menu,
+.categorie-bloc h3,
+.categorie { border-color: var(--bord); }
+
+details,
+details:hover,
+details[open] {
+  background-color: var(--bloc-clair);
+  border-color: var(--bord);
+  color: var(--texte);
+}
+
+details p { color: var(--texte-doux); border-color: var(--bord); }
+summary::after { color: var(--bleu); }
+
+/* ===== Fenetres laterales ===== */
+dialog { background-color: var(--bloc); color: var(--texte); }
+dialog::backdrop { background-color: rgba(27, 35, 48, 0.5); }
+dialog h3 { color: var(--texte); }
+.infos { background-color: var(--bloc-clair); border-left-color: var(--bleu); }
+.popup-logo { padding: 10px; background-color: white; border-radius: 10px; }
+
+.fermer,
+.bouton-telecharger {
+  background-color: var(--bloc-clair);
+  border-color: var(--bord);
+  color: var(--texte);
+}
+
+.fermer:hover,
+.bouton-telecharger:hover { background-color: var(--bord); border-color: var(--bleu); }
+.icone-telecharger,
+.bouton-telecharger small { color: var(--bleu); border-color: var(--bord); }
+
+/* ===== Pages projet ===== */
+.projet-entete {
+  background-color: var(--bloc);
+  border: 1px solid var(--bord);
+  color: var(--texte);
+}
+
+.projet-entete img { border-radius: 8px; }
+.bouton-retour { color: var(--bleu); border-color: var(--bleu); }
+.bouton-retour:hover { background-color: var(--bleu); color: white; }
+.projet-detail p,
+.projet-detail li { max-width: 80ch; }
+
+footer { color: var(--texte-doux); }
+
+/* Contour visible quand on navigue au clavier */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--bleu);
+  outline-offset: 3px;
+}
+
+/* ===== Textes blancs de style.css a passer en fonce ===== */
+.carte,
+.categorie,
+.fleche-carrousel { color: var(--texte); }
+.categorie:hover { background-color: var(--bloc-clair); }
+.categorie.actif { background-color: var(--bleu); color: white; }
+
+.lire-plus:hover,
+.lien-projet:hover,
+.contact-ligne a:hover { background: none; color: var(--texte); }
+
+.bouton-petit { border-color: var(--bleu); color: var(--bleu); }
+.bouton-petit:hover { background-color: var(--bleu); color: white; }
+
+/* Contour des logos et images a fond blanc */
+.etape img,
+.popup-logo,
+.experience img,
+.projet img,
+.projet-entete img,
+.courbe { border: 1px solid var(--bord); box-sizing: border-box; }
+
+/* ===== PC : une seule experience = carte en largeur ===== */
+@media (min-width: 801px) {
+  .experience:only-child {
+    flex-basis: 100%;
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    column-gap: 24px;
+    padding: 20px;
+  }
+
+  .experience:only-child img { grid-row: 1 / 4; }
+  .experience:only-child h3 { margin: 0; text-align: left; }
+  .experience:only-child p { margin: 6px 0; font-size: 14px; }
+  .experience:only-child .lire-plus { margin: 0; padding: 0; border: none; font-size: 14px; }
+}
+
+/* ===== Telephone ===== */
+@media (max-width: 800px) {
+  .accroche {
+    flex-direction: column-reverse;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px 20px;
+  }
+
+  .accroche h1 { font-size: 34px; }
+  .accroche-statut { font-size: 16px; }
+  .accroche .photo { width: 130px; height: 130px; }
+  .experience:only-child { flex-basis: 100%; }
+
+  /* La frise passe a la verticale */
+  .frise {
+    grid-template-columns: 1fr;
+    padding: 0 0 0 22px;
+    border-top: none;
+    border-left: 2px solid var(--bord);
+  }
+
+  .etape::before { top: 22px; left: -32px; }
+}
