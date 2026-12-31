@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Kabbachi Ryan">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transmission hertzienne - Kabbachi Ryan</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="stylesheet" href="../Css/theme.css">
+    <link rel="icon" type="image/svg" href="../images/logo.svg">
+</head>
+
+<body>
+    <main>
+        <section class="projet-entete">
+            <div class="projet-entete-texte">
+                <h2>Transmission hertzienne à 9,4 GHz</h2>
+                <p>TP réalisé en binôme dans le cadre de la SAÉ 1.03, décembre 2026.</p>
+                <a class="bouton-retour" href="projet1.html">&larr; Retour au projet</a>
+            </div>
+            <img src="../images/hertz-fading.png" alt="Aperçu du projet Transmission hertzienne">
+        </section>
+
+        <section class="projet-detail">
+            <h2>Objectif</h2>
+            <p>Mesurer comment la puissance reçue baisse avec la distance, puis voir l'effet d'une réflexion au sol.</p>
+
+            <h2>Ce que nous avons fait</h2>
+            <ul>
+                <li><strong>Mesures :</strong> relevés tous les 3 cm sur un banc d'antennes (cornet et dipôle), avec et sans plaques métalliques au sol.</li>
+                <li><strong>Exploitation :</strong> calcul des puissances, tracé des courbes et régression linéaire sur tableur.</li>
+                <li><strong>Simulation :</strong> effet du sol jusqu'à 200 m.</li>
+            </ul>
+
+            <h2>Résultats</h2>
+            <p><strong>Sans réflexion :</strong> la puissance baisse en 1/d<sup>3,27</sup> (R² = 0,949), alors que la théorie prévoit 1/d². Causes probables : antennes trop proches et réflexions restantes.</p>
+            <img class="courbe" src="../images/hertz-regression.png" alt="Droite de régression de pente -3,27">
+            <p><strong>Avec réflexion :</strong> le signal passe de 1,62 µW à 0,98 m à 0,030 µW à 1,43 m, soit environ 17 dB d'écart. L'onde directe et l'onde réfléchie s'additionnent ou s'annulent selon la distance.</p>
+            <img class="courbe" src="../images/hertz-fading.png" alt="Puissance reçue avec et sans réflexion au sol">
+
+            <h2>À retenir</h2>
+            <p>Près du sol, quelques centimètres peuvent faire chuter le signal : il faut prévoir une marge dans le bilan de liaison.</p>
+        </section>
+    </main>
+
+    <!-- ================= PIED DE PAGE ================= -->
+    <footer>
+        <img src="../images/logo.svg" alt="Logo Ryan" class="logo">
+        <p><strong>Portfolio créé par Ryan Kabbachi</strong></p>
+        <p>&copy; 2026 KABBACHI Ryan</p>
+    </footer>
+
+</body>
+
+</html>

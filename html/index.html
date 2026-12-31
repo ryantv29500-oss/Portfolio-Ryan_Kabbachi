@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Kabbachi Ryan</title>
     <link rel="stylesheet" href="../Css/style.css">
+    <link rel="stylesheet" href="../Css/theme.css">
     <link rel="icon" type="image/svg" href="../images/logo.svg">
     <meta name="google-site-verification" content="CBOxGX92fB97hvZfUruB4ZRoj5RKlBTNvWJN7Ij-VKY" />
 </head>
@@ -16,7 +17,7 @@
     <!-- ================= MENU ================= -->
     <header>
         <nav>
-            <a href="#a-propos"><img src="../images/logo.svg" alt="Logo Ryan" class="logo"></a>
+            <a href="#"><img src="../images/logo.svg" alt="Logo Ryan" class="logo"></a>
             <button class="menu-burger" aria-label="Ouvrir le menu">&#9776;</button>
             <ul>
                 <li><a href="#a-propos">À propos de moi</a></li>
@@ -32,40 +33,50 @@
     </header>
 
     <main>
+        <!-- ================= ACCROCHE ================= -->
+        <section class="accroche">
+            <div class="accroche-texte">
+                <h1>Je suis <span class="bleu">Ryan Kabbachi</span></h1>
+                <p class="accroche-statut">Étudiant en 1re année de BUT Réseaux et Télécommunications</p>
+                <p class="accroche-alternance">Recherche alternance, septembre 2027</p>
+                <div class="accroche-boutons">
+                    <a class="bouton-plein" href="../CV_Ryan_Kabbachi.pdf" target="_blank">Voir mon CV</a>
+                    <a class="bouton-vide" href="#contact">Me contacter</a>
+                </div>
+            </div>
+            <img src="../images/Photo ryan.jpg" alt="Photo de Ryan Kabbachi" class="photo">
+        </section>
+
         <!-- ================= À PROPOS ================= -->
         <section id="a-propos">
             <h2>À propos de moi</h2>
-            <div class="a-propos-contenu">
-                <div class="a-propos-texte">
-                    <h3>Je suis <span class="bleu">Ryan Kabbachi</span></h3>
-                    <h4>Étudiant en 1re année de BUT Réseaux et Télécommunications</h4>
-                    <p>J'ai 20 ans, je viens de Sermoyer dans l'Ain (01).</p>
-                    <p>Au sein de ma formation à l'IUT d'Aubière, j'apprends les concepts fondamentaux des réseaux, de la sécurité et des télécommunications à travers des cours, des travaux dirigés (TD), des travaux pratiques (TP) et des Situations d'Apprentissage et d'Évaluation (SAÉ). Cette approche concrète me permet d'acquérir des bases solides que je souhaite désormais mettre en pratique en entreprise dans le cadre d'une <strong>alternance en 2<sup>e</sup> année de BUT R&amp;T</strong>, dès septembre 2027.</p>
-                </div>
-                <img src="../images/Photo ryan.jpg" alt="Photo de Ryan Kabbachi" class="photo">
-            </div>
+            <p>J'ai 20 ans, je viens de Sermoyer dans l'Ain (01).</p>
+            <p>Au sein de ma formation à l'IUT d'Aubière, j'apprends les concepts fondamentaux des réseaux, de la sécurité et des télécommunications à travers des cours, des travaux dirigés (TD), des travaux pratiques (TP) et des Situations d'Apprentissage et d'Évaluation (SAÉ). Cette approche concrète me permet d'acquérir des bases solides que je souhaite désormais mettre en pratique en entreprise dans le cadre d'une <strong>alternance en 2<sup>e</sup> année de BUT R&amp;T</strong>, dès septembre 2027.</p>
         </section>
 
         <!-- ================= FORMATION ================= -->
         <section id="formation">
             <h2>Mes formations</h2>
 
-            <div class="carte ligne cliquable" onclick="ouvrir('popup-iut')">
-                <img src="../images/logo-uca.png" alt="Logo IUT Clermont Auvergne">
-                <p>IUT Clermont Auvergne</p>
-                <span class="fleche">&rarr;</span>
-            </div>
-
-            <div class="carte ligne cliquable" onclick="ouvrir('popup-pass')">
-                <img src="../images/cropped-Logo-256.png" alt="Logo Université Claude Bernard Lyon 1">
-                <p> Parcours D'accès spécifique santé </p>
-                <span class="fleche">&rarr;</span>
-            </div>
-
-            <div class="carte ligne cliquable" onclick="ouvrir('popup-lycee')">
-                <img src="../images/Lycee-Gabriel-Voisin-Tournus.webp" alt="Logo du lycée Gabriel-Voisin">
-                <p>Lycée Gabriel-Voisin</p>
-                <span class="fleche">&rarr;</span>
+            <div class="frise">
+                <button class="etape" onclick="ouvrir('popup-lycee')">
+                    <span class="etape-date">2022 - 2025</span>
+                    <img src="../images/Lycee-Gabriel-Voisin-Tournus.webp" alt="Logo du lycée Gabriel-Voisin">
+                    <strong>Lycée Gabriel-Voisin</strong>
+                    <span>Baccalauréat général</span>
+                </button>
+                <button class="etape" onclick="ouvrir('popup-pass')">
+                    <span class="etape-date">2025 - 2026</span>
+                    <img src="../images/cropped-Logo-256.png" alt="Logo PASS">
+                    <strong>Université Claude Bernard Lyon 1</strong>
+                    <span>Parcours d'accès spécifique santé</span>
+                </button>
+                <button class="etape etape-actuelle" onclick="ouvrir('popup-iut')">
+                    <span class="etape-date">2026 - Présent</span>
+                    <img src="../images/logo-uca.png" alt="Logo IUT Clermont Auvergne">
+                    <strong>IUT Clermont Auvergne</strong>
+                    <span>BUT Réseaux et Télécommunications</span>
+                </button>
             </div>
 
             <dialog id="popup-iut">
@@ -190,18 +201,6 @@
                             respect des cadences et des consignes de sécurité.</p>
                         <button class="lire-plus" onclick="ouvrir('popup-exp1')">Lire plus &rarr;</button>
                     </div>
-                    <div class="carte experience cache">
-                        <img src="../images/experience2.png" alt="Logo expérience 2">
-                        <h3>Expérience 2</h3>
-                        <p>À REMPLIR : une phrase qui résume ce que tu as fait.</p>
-                        <button class="lire-plus" onclick="ouvrir('popup-exp2')">Lire plus &rarr;</button>
-                    </div>
-                    <div class="carte experience cache">
-                        <img src="../images/experience3.png" alt="Logo expérience 3">
-                        <h3>Expérience 3</h3>
-                        <p>À REMPLIR : une phrase qui résume ce que tu as fait.</p>
-                        <button class="lire-plus" onclick="ouvrir('popup-exp3')">Lire plus &rarr;</button>
-                    </div>
                 </div>
 
                 <button class="fleche-carrousel cache" onclick="defiler(1)">&#8250;</button>
@@ -227,45 +226,28 @@
                     montré l'importance du travail en équipe : sur une ligne de production, chaque poste dépend des
                     autres.</p>
             </dialog>
-
-            <dialog id="popup-exp2">
-                <button class="fermer" onclick="fermer('popup-exp2')">&times;</button>
-                <img class="popup-logo" src="../images/experience2.png" alt="Logo expérience 2">
-                <div class="infos">
-                    <p><strong>Nom de l'entreprise :</strong> À REMPLIR</p>
-                    <p><strong>Statut :</strong> À REMPLIR</p>
-                </div>
-                <h3>Situation initiale</h3>
-                <p>À REMPLIR</p>
-                <h3>But</h3>
-                <p>À REMPLIR</p>
-                <h3>Tâches</h3>
-                <p>À REMPLIR</p>
-                <h3>Valeur ajoutée</h3>
-                <p>À REMPLIR</p>
-            </dialog>
-
-            <dialog id="popup-exp3">
-                <button class="fermer" onclick="fermer('popup-exp3')">&times;</button>
-                <img class="popup-logo" src="../images/experience3.png" alt="Logo expérience 3">
-                <div class="infos">
-                    <p><strong>Nom de l'entreprise :</strong> À REMPLIR</p>
-                    <p><strong>Statut :</strong> À REMPLIR</p>
-                </div>
-                <h3>Situation initiale</h3>
-                <p>À REMPLIR</p>
-                <h3>But</h3>
-                <p>À REMPLIR</p>
-                <h3>Tâches</h3>
-                <p>À REMPLIR</p>
-                <h3>Valeur ajoutée</h3>
-                <p>À REMPLIR</p>
-            </dialog>
         </section>
 
         <!-- ================= COMPÉTENCES ================= -->
         <section id="competences">
             <h2>Mes compétences</h2>
+
+            <ul class="etiquettes">
+                <li>Cisco</li>
+                <li>Packet Tracer</li>
+                <li>VLAN</li>
+                <li>IPv4 / IPv6</li>
+                <li>Wireshark</li>
+                <li>SSH</li>
+                <li>Linux</li>
+                <li>Bash</li>
+                <li>Python</li>
+                <li>HTML / CSS</li>
+                <li>VirtualBox</li>
+                <li>VMware</li>
+                <li>Fibre optique</li>
+                <li>Oscilloscope</li>
+            </ul>
 
             <div class="onglets">
                 <button class="onglet actif" onclick="afficherOnglet('humaines', this)">Humaines</button>
@@ -335,7 +317,7 @@
                         </details>
                         <details>
                             <summary>Services et protocoles réseau (DNS, DHCP, SSH, FTP, Telnet)</summary>
-                            <p>Au cours de ma formation, notamment en TP, j'ai vu et configuré des services DNS (résolution de noms de domaine) et DHCP (attribution automatique d'adresses IP) sur Windows Server et Linux. J'ai également utilisé SSH pour des connexions sécurisées, testé FTP et Telnet, et analysé des trames avec Wireshark.</p>
+                            <p>Au cours de ma formation, notamment en TP, j'ai vu et configuré des services DNS (résolution de noms de domaine) et DHCP (attribution automatique d'adresses IP) sur un équipement TP-Link, sous Cisco Packet Tracer et sur Linux. J'ai également utilisé SSH pour des connexions sécurisées, testé FTP et Telnet, et analysé des trames avec Wireshark.</p>
                         </details>
                     </div>
 
@@ -382,8 +364,8 @@
                     <div id="cat-systemes" class="categorie-bloc cache">
                         <h3>Systèmes</h3>
                         <details>
-                            <summary>Administration Linux en ligne de commande</summary>
-                            <p>Au cours de ma formation, notamment lors de mes travaux dirigés et travaux pratiques, j'ai pris en main Linux en ligne de commande pour naviguer dans l'arborescence, gérer des fichiers et administrer les droits et permissions utilisateurs.</p>
+                            <summary>Administration Linux en lignes de commandes</summary>
+                            <p>Au cours de ma formation, notamment lors de mes travaux dirigés et travaux pratiques, j'ai pris en main Linux en lignes de commandes pour naviguer dans l'arborescence, gérer des fichiers et administrer les droits et permissions utilisateurs.</p>
                         </details>
                         <details>
                             <summary>Virtualisation de systèmes</summary>
@@ -443,13 +425,13 @@
                     <h3>Sport</h3>
                     <p><strong>Musculation :</strong> la salle est devenue un vrai rendez-vous avec moi-même. Chaque
                         séance me fait progresser, physiquement comme mentalement : je gagne en force, en confiance, et
-                        je cherche toujours à battre mes propres limites. Aujourd'hui , j'ai acquis le Niveau équivalent
+                        je cherche toujours à battre mes propres limites. Aujourd'hui, j'ai acquis le niveau équivalent
                         au maximum
                         requis aux évaluations
                         militaires (CSO / CCPM) sur les
                         exercices suivants : 85
                         pompes/min (max requis 50),
-                        20 tractions strictes(maximum à 17), test
+                        20 tractions strictes (maximum à 17), test
                         navette Luc Léger (VMA 16
                         km/h), chaise isométrique (2
                         min 50)</p>
@@ -512,8 +494,8 @@
             <div class="contact-ligne">
                 <span><strong>🌐 Réseaux sociaux</strong></span>
                 <span id="reseaux">
-                    <a href="https://www.linkedin.com/in/monid" target="_blank">LinkedIn</a>
                     <a href="https://github.com/ryantv29500-oss" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ryan-kabbachi-0a5" target="_blank">LinkedIn</a>
                 </span>
             </div>
         </section>
@@ -530,4 +512,3 @@
 </body>
 
 </html>
-```[cite: 13, 14, 34]
